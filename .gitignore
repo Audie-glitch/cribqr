@@ -1,0 +1,13 @@
+node_modules
+dist
+dist-ssr
+*.local
+.DS_Store
+.env
+logs
+*.log
+
+dist-pages
+tokens
+.wrangler
+.vercel
